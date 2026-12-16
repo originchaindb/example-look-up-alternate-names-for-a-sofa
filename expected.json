@@ -1,0 +1,17 @@
+[
+  [
+    {
+      "id": "A"
+    }
+  ],
+  [
+    {
+      "id": "A",
+      "body": "blue sofa"
+    },
+    {
+      "id": "B",
+      "body": "red couch"
+    }
+  ]
+]
