@@ -1,6 +1,6 @@
 # Look up alternate names for a sofa
 
-**Interior design** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3303) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#look-up-alternate-names-for-a-sofa)
+**Interior design** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3303)
 
 **What if the customer says couch?** A design studio might miss half its options because customers and suppliers use different names. A small list of alternatives can rescue a search.
 
